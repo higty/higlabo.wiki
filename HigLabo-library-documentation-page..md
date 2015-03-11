@@ -1,2 +1,3 @@
 HigLabo documentation page is here!
-http://library.higlabo.com/
+
+[HigLabo documentation](http://library.higlabo.com/)
